@@ -1,0 +1,13 @@
+GitHub Push ─► GitHub Actions ─► Docker Build ─► Helm Chart ─► K8s (US/EU)
+       ▲                                      ▼
+   Grafana  ◄── Prometheus  ◄── ServiceMonitor
+
+Flask:一个轻量级的 Python Web 框架
+Redis:一个开源的高性能键值对数据库
+Docker：一个开源的容器化平台，用于自动化应用程序的部署、扩展和管理。
+Kubernetes (K8s)：一个开源的容器编排平台，用于自动化容器化应用程序的部署、扩展和管理。
+Helm：Kubernetes 的包管理工具，用于简化应用程序的部署和管理。
+Terraform：一个开源的基础设施即代码（IaC）工具，用于定义和提供数据中心基础设施。
+GitHub Actions：GitHub 提供的持续集成和持续部署（CI/CD）平台。
+Prometheus：一个开源的系统监控和报警工具包，主要用于记录实时的服务指标。
+Grafana：一个开源的数据可视化平台，支持多种数据源。
